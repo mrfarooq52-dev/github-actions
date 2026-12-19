@@ -4,10 +4,10 @@ on: push
 
 jobs:
   test:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     step:
 
-     - run: echo "hello murtaza"
-     - run: touch abc.txt
-     - run: echo "we are learing devops"
-     - run: echo "Job Finished"            
+    - run: echo "hello murtaza"
+    - run: touch abc.txt
+    - run: echo "we are learing devops"
+    - run: echo "Job Finished"            
